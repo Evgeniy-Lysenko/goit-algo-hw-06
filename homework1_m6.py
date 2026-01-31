@@ -1,5 +1,4 @@
 # Модуль 6 система для управління адресною книгою.
-
 from collections import UserDict
 
 class Field:
